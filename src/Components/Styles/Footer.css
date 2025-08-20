@@ -1,0 +1,19 @@
+.footer-section {
+  background-color: #121212;
+}
+
+.footer-section input,
+.footer-section textarea {
+  background-color: #1e1e1e;
+  border: none;
+  color: white;
+}
+
+.footer-section input::placeholder,
+.footer-section textarea::placeholder {
+  color: #aaa;
+}
+
+.footer-section .social-icons a:hover {
+  color: orange;
+}

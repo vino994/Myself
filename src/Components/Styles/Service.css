@@ -1,0 +1,34 @@
+.services-section {
+  background-color: #121212;
+}
+
+.service-card {
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 20px rgba(255, 255, 255, 0.05);
+}
+
+.service-card .icon {
+  font-size: 1.8rem;
+  color: orange;
+}
+
+.service-card.highlight {
+  background-color: orange;
+  color: black;
+}
+
+.service-card.highlight .icon {
+  color: black;
+}
+
+.stat-icon {
+  font-size: 1.5rem;
+  color: orange;
+}
