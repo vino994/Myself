@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/vino994/Myself/static/css/main.717eee9a.css",
+    "main.js": "/vino994/Myself/static/js/main.ee6fc290.js",
+    "static/js/453.feaefce1.chunk.js": "/vino994/Myself/static/js/453.feaefce1.chunk.js",
+    "static/media/3.jpg": "/vino994/Myself/static/media/3.2a1a92212cd5b7745b81.jpg",
+    "static/media/5.jpg": "/vino994/Myself/static/media/5.b27d641e1ba033bdd551.jpg",
+    "static/media/4.jpg": "/vino994/Myself/static/media/4.2f332492db5532a0457c.jpg",
+    "static/media/2.jpg": "/vino994/Myself/static/media/2.ce41db871765c12acc9a.jpg",
+    "static/media/6.jpg": "/vino994/Myself/static/media/6.0f050f63f6c3eadc418e.jpg",
+    "static/media/mine.png": "/vino994/Myself/static/media/mine.5cf035c6f3e3602d03c7.png",
+    "index.html": "/vino994/Myself/index.html",
+    "main.717eee9a.css.map": "/vino994/Myself/static/css/main.717eee9a.css.map",
+    "main.ee6fc290.js.map": "/vino994/Myself/static/js/main.ee6fc290.js.map",
+    "453.feaefce1.chunk.js.map": "/vino994/Myself/static/js/453.feaefce1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.717eee9a.css",
+    "static/js/main.ee6fc290.js"
+  ]
+}
